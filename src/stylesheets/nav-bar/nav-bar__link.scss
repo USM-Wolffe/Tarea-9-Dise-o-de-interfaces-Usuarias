@@ -1,0 +1,16 @@
+.nav-bar__link {
+  display: inline-block;
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
+  transition: background-color 0.3s;
+
+  &:hover {
+    background-color: #0055aa;
+  }
+
+  &--active {
+    background-color: #0066cc;
+    font-weight: bold;
+  }
+}
